@@ -19,7 +19,7 @@ nav_order: 2
 
 {% bibliography --group_by none --query @*[journal~=arXiv] %}
 
-<h2>Publications</h2>
+<h2>Journal and Conference Papers</h2>
 
 {% bibliography --query @*[journal!~arXiv] %}
 
