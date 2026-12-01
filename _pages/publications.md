@@ -9,16 +9,18 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
-
 <div class="publications">
 
   <p style="font-size: 0.9rem; font-style: italic; margin-top: -1rem; margin-bottom: 2rem;">
     * Equal contribution
   </p>
 
-{% bibliography %}
+<h2>Preprints</h2>
+
+{% bibliography --group_by none --query @*[journal~=arXiv] %}
+
+<h2>Publications</h2>
+
+{% bibliography --query @*[journal!~arXiv] %}
 
 </div>
