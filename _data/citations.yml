@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-24'
+  last_updated: '2026-11-30'
 papers:
   j5zC8uMAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -106,7 +106,7 @@ papers:
     title: Adaptive Unmanned Surface Vehicle Control Under Perturbations With a Tunable Settling Time
     year: '2026'
   j5zC8uMAAAAJ:mVmsd5A6BfQC:
-    citations: 1
+    citations: 2
     title: Fast Motion Planning for Non-Holonomic Mobile Robots via a Rectangular Corridor Representation of Structured Environments
     year: '2026'
   j5zC8uMAAAAJ:qUcmZB5y_30C:
