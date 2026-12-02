@@ -8,57 +8,60 @@ cv:
     Experience:
       - position: Ph.D. Researcher
         company: "[MECO Research Team](https://www.mech.kuleuven.be/en/pma/research/meco), KU Leuven"
-        location: Leuven, Belgium
+        location: Leuven, BE
         start_date: 2022-11
         summary: Fast and safe motion planning and control for autonomous systems.
       - position: Robotics Research Contractor
-        company: "MIT [Senseable City Lab](https://senseable.mit.edu/), in collaboration with [CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory) and the AMS Institute"
+        company: "[Senseable City Lab](https://senseable.mit.edu/), Massachusetts Institute of Technology"
         location: Remote
         start_date: 2022-07
         end_date: 2022-12
+        summary: Autonomy software for self-reconfiguring modular robotic boats.
       - position: Graduate Researcher
         company: "[Cyber-Physical Systems group](https://tec.mx/en/research/cyber-physical-systems), Tecnologico de Monterrey"
-        location: Monterrey, Mexico
+        location: Monterrey, MX
         start_date: 2020-08
         end_date: 2022-06
         summary: Robust control for autonomous systems.
       - position: Research and Development Intern
         company: "[ifm](https://www.ifm.com/)"
-        location: Monterrey, Mexico
+        location: Monterrey, MX
         start_date: 2019-08
         end_date: 2020-02
         summary: Design, manufacture, and automation of an unmanned ground vehicle for ifm sensors demonstration.
       - position: Undergraduate Researcher
         company: "[Cyber-Physical Systems group](https://tec.mx/en/research/cyber-physical-systems), Tecnologico de Monterrey"
-        location: Monterrey, Mexico
+        location: Monterrey, MX
         start_date: 2019-08
         end_date: 2019-12
         summary: Mechanical design and robust control for unmanned surface vehicles (USVs).
       - position: Undergraduate Research Trainee
         company: "[Aerospace Mechatronics Lab](https://aerospacemechatronics.lab.mcgill.ca/), McGill University / [HumanITas Solutions](https://www.humanitas.io/)"
-        location: Montreal, Canada
+        location: Montreal, CA
         start_date: 2018-05
         end_date: 2018-08
         summary: Payload transportation with an unmanned aerial vehicle (UAV) using vision-based control.
 
     Education:
       - institution: KU Leuven
-        location: Leuven, Belgium
+        location: Leuven, BE
         area: Mechanical Engineering (Robotics)
         studyType: Ph.D.
         start_date: 2022
         highlights:
           - "Thesis: _Safe Motion Planning for Mobile Robots: Free-Space Representations and Safety Guarantees in Global and Local Planning_"
+          - "Advisors: Prof. Jan Swevers and Prof. Wilm Decré"
       - institution: Tecnologico de Monterrey
-        location: Monterrey, Mexico
+        location: Monterrey, MX
         area: Engineering (Robotics)
         studyType: M.S.
         start_date: 2020
         end_date: 2022
         highlights:
           - "Thesis: _Adaptive Sliding Mode Control for an Autonomous Surface Vehicle Subject to Wind, Waves, and Currents_"
+          - "Advisor: Prof. Herman Castañeda"
       - institution: Tecnologico de Monterrey
-        location: Monterrey, Mexico
+        location: Monterrey, MX
         area: Mechatronics Engineering
         studyType: B.S.
         start_date: 2015
@@ -67,18 +70,18 @@ cv:
     Research Visits:
       - position: Visiting Ph.D. Researcher
         company: "[CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory), Massachusetts Institute of Technology"
-        location: Cambridge, MA, USA
+        location: Cambridge, US
         start_date: 2023
         end_date: 2024
         summary: Recurring visits funded by the MIT-Belgium – KU Leuven Seed Fund (MISTI).
       - position: Visiting Researcher
-        company: "[TU Delft](https://www.tudelft.nl/) and [AMS Institute](https://www.ams-institute.org/)"
-        location: Amsterdam, The Netherlands
+        company: "[Autonomous Multi-Robots Lab](https://autonomousrobots.nl/), TU Delft and [Senseable City Lab](https://senseable.mit.edu/), AMS Institute"
+        location: Amsterdam, NL
         start_date: 2024-04
         end_date: 2024-04
       - position: Visiting M.S. Student
-        company: "MIT [Senseable City Lab](https://senseable.mit.edu/), in collaboration with [CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory) and the AMS Institute"
-        location: Cambridge, MA, USA
+        company: "[Senseable City Lab](https://senseable.mit.edu/) and [CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory), Massachusetts Institute of Technology"
+        location: Cambridge, US
         start_date: 2022-05
         end_date: 2022-06
 
