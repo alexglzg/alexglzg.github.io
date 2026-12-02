@@ -11,15 +11,11 @@ cv:
         location: Leuven, Belgium
         start_date: 2022-11
         summary: Fast and safe motion planning and control for autonomous systems.
-      - position: Recurring Visiting Researcher
-        company: "Massachusetts Institute of Technology ([CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory) & [Senseable City Lab](https://senseable.mit.edu/))"
-        location: Cambridge, MA, USA
-        start_date: 2021-07
-        end_date: 2024-12
-        highlights:
-          - Recurrent Ph.D. visits to CSAIL as part of a collaboration funded by the MIT International Science and Technology Initiatives (MISTI) MIT-Belgium KU Leuven Seed Fund.
-          - Robotics research contractor at the MIT Senseable City Lab, in collaboration with CSAIL and the AMS Institute.
-          - M.S. visiting student at the MIT Senseable City Lab, in collaboration with CSAIL and the AMS Institute.
+      - position: Robotics Research Contractor
+        company: "MIT [Senseable City Lab](https://senseable.mit.edu/), in collaboration with [CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory) and the AMS Institute"
+        location: Remote
+        start_date: 2022-07
+        end_date: 2022-12
       - position: Graduate Researcher
         company: "[Cyber-Physical Systems group](https://tec.mx/en/research/cyber-physical-systems), Tecnologico de Monterrey"
         location: Monterrey, Mexico
@@ -67,6 +63,24 @@ cv:
         studyType: B.S.
         start_date: 2015
         end_date: 2020
+
+    Research Visits:
+      - position: Visiting Ph.D. Researcher
+        company: "[CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory), Massachusetts Institute of Technology"
+        location: Cambridge, MA, USA
+        start_date: 2023
+        end_date: 2024
+        summary: Recurring visits funded by the MIT-Belgium – KU Leuven Seed Fund (MISTI).
+      - position: Visiting Researcher
+        company: "[TU Delft](https://www.tudelft.nl/) and [AMS Institute](https://www.ams-institute.org/)"
+        location: Amsterdam, The Netherlands
+        start_date: 2024-04
+        end_date: 2024-04
+      - position: Visiting M.S. Student
+        company: "MIT [Senseable City Lab](https://senseable.mit.edu/), in collaboration with [CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory) and the AMS Institute"
+        location: Cambridge, MA, USA
+        start_date: 2022-05
+        end_date: 2022-06
 
     Research Interests:
       - name: Research

@@ -18,13 +18,40 @@
           {% endcapture %}
 
           {% if start_date != '' %}
-            {% comment %} Extract year only from dates like "1933-01-01" or just use "1933" as is {% endcomment %}
-            {% assign startDate = start_date | strip | split: '-' | first %}
-            {% assign endDate = end_date | strip | split: '-' | first | default: 'Present' %}
-            {% if startDate == endDate %}
-              {% assign date = startDate %}
+            {% comment %}
+              Dates are shown with the precision given in the data:
+              "2023" shows the year, "2022-05" shows "May 2022".
+            {% endcomment %}
+            {% assign month_names = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ',' %}
+            {% assign s_parts = start_date | strip | split: '-' %}
+            {% assign e_parts = end_date | strip | split: '-' %}
+            {% assign s_year = s_parts[0] %}
+            {% assign e_year = e_parts[0] | default: 'Present' %}
+            {% assign s_month = '' %}
+            {% assign e_month = '' %}
+            {% if s_parts.size > 1 %}
+              {% assign i = s_parts[1] | plus: 0 | minus: 1 %}
+              {% assign s_month = month_names[i] %}
+            {% endif %}
+            {% if e_parts.size > 1 %}
+              {% assign i = e_parts[1] | plus: 0 | minus: 1 %}
+              {% assign e_month = month_names[i] %}
+            {% endif %}
+
+            {% if s_month == '' %}
+              {% if s_year == e_year %}
+                {% assign date = s_year %}
+              {% else %}
+                {% assign date = s_year | append: ' - ' | append: e_year %}
+              {% endif %}
+            {% elsif s_year == e_year and s_month == e_month %}
+              {% assign date = s_month | append: ' ' | append: s_year %}
+            {% elsif s_year == e_year %}
+              {% assign date = s_month | append: ' - ' | append: e_month | append: ' ' | append: s_year %}
             {% else %}
-              {% assign date = startDate | append: ' - ' | append: endDate %}
+              {% assign s_label = s_month | append: ' ' | append: s_year %}
+              {% assign e_label = e_month | append: ' ' | append: e_year | strip %}
+              {% assign date = s_label | append: ' -<br>' | append: e_label %}
             {% endif %}
           {% else %}
             {% assign date = '' %}
