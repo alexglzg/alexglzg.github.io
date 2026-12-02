@@ -40,7 +40,7 @@ _Thesis: "Efficient Free Space Representation for Robot Motion Planning Using In
 
 **Related Publications:**
 <div class="publications">
-  {% bibliography -f papers -q @*[preview=ICRA26.gif] %}
+  {% bibliography -f papers -q @*[preview=ICRA26.mp4] %}
 </div>
 
 ---
@@ -50,7 +50,7 @@ _Thesis: "Decentralised Motion Planning for Holonomic Multi-Agent Systems Using 
 
 **Related Publications:**
 <div class="publications">
-  {% bibliography -f papers -q @*[preview=MagLevADMM-CBF.gif] %}
+  {% bibliography -f papers -q @*[preview=MagLevADMM-CBF.mp4] %}
 </div>
 
 ---

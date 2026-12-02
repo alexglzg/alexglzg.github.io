@@ -28,6 +28,20 @@
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
+        {% elsif entry.preview contains '.mp4' %}
+          <figure>
+            <video
+              class="preview z-depth-1 rounded"
+              src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}"
+              style="width: 100%; height: auto;"
+              autoplay
+              loop
+              muted
+              playsinline
+              data-zoomable-video
+              aria-label="{{ entry.preview }}"
+            ></video>
+          </figure>
         {% else %}
           {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
           {%

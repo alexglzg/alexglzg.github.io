@@ -444,6 +444,27 @@ nav[data-toggle="toc"] {
   z-index: 999;
 }
 
+// Click-to-zoom for video previews (see assets/js/zoom.js), styled like medium-zoom
+[data-zoomable-video] {
+  cursor: zoom-in;
+  position: relative;
+  transition: transform 300ms;
+}
+
+.video-zoom-overlay {
+  position: fixed;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 300ms;
+  cursor: zoom-out;
+  z-index: 999;
+}
+
+.video-zoom-opened {
+  cursor: zoom-out;
+  z-index: 1000;
+}
+
 #toc-sidebar {
   z-index: 1;
 }
