@@ -74,16 +74,22 @@ cv:
         start_date: 2023
         end_date: 2024
         summary: Recurring visits funded by the MIT-Belgium – KU Leuven Seed Fund (MISTI).
+        highlights:
+          - "Host: Prof. Daniela Rus"
       - position: Visiting Researcher
-        company: "[Autonomous Multi-Robots Lab](https://autonomousrobots.nl/), TU Delft and [Senseable City Lab](https://senseable.mit.edu/), AMS Institute"
+        company: "[Autonomous Multi-Robots Lab](https://autonomousrobots.nl/), TU Delft and [Amsterdam Institute for Advanced Metropolitan Solutions](https://www.ams-institute.org/)"
         location: Amsterdam, NL
         start_date: 2024-04
         end_date: 2024-04
+        highlights:
+          - "Host: Prof. Javier Alonso-Mora"
       - position: Visiting M.S. Student
         company: "[Senseable City Lab](https://senseable.mit.edu/) and [CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory), Massachusetts Institute of Technology"
         location: Cambridge, US
         start_date: 2022-05
         end_date: 2022-06
+        highlights:
+          - "Hosts: Prof. Carlo Ratti and Prof. Daniela Rus"
 
     Research Interests:
       - name: Research
@@ -142,7 +148,7 @@ cv:
           - Simulation environments for unicycle, bicycle, and truck-trailer robots.
           - Experimental "mobile arena" setup and deployment on differential-drive and truck-trailer robots.
       - position: Roboat
-        company: MIT & AMS Institute
+        company: Massachusetts Institute of Technology and Amsterdam Institute for Advanced Metropolitan Solutions
         start_date: 2021-07
         end_date: 2024-12
         summary: Autonomous vessels for urban waterways.
@@ -192,7 +198,7 @@ cv:
     Grants and Funding:
       - title: MIT-Belgium – KU Leuven Seed Fund (MISTI)
         date: 2023
-        summary: Grant for the project "Safe and Fast Motion Planning and Control for Autonomous Urban Boats using Model Predictive Control", including the organization of a workshop on optimal control and MPC at MIT CSAIL (2024).
+        summary: Grant for the project "Safe and Fast Motion Planning and Control for Autonomous Urban Boats using Model Predictive Control".
       - title: CONACYT Graduate Scholarship
         awarder: Mexican National Council of Science and Technology
         date: 2020
