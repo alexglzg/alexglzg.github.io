@@ -10,7 +10,7 @@ cv:
         company: "[MECO Research Team](https://www.mech.kuleuven.be/en/pma/research/meco), KU Leuven"
         location: Leuven, Belgium
         start_date: 2022-11
-        summary: Fast and safe motion planning for robotic systems.
+        summary: Fast and safe motion planning and control for autonomous systems.
       - position: Recurring Visiting Researcher
         company: "Massachusetts Institute of Technology ([CSAIL](https://www.csail.mit.edu/research/distributed-robotics-laboratory) & [Senseable City Lab](https://senseable.mit.edu/))"
         location: Cambridge, MA, USA
@@ -28,7 +28,7 @@ cv:
         summary: Robust control for autonomous systems.
       - position: Research and Development Intern
         company: "[ifm](https://www.ifm.com/)"
-        location: San Pedro Garza García, Mexico
+        location: Monterrey, Mexico
         start_date: 2019-08
         end_date: 2020-02
         summary: Design, manufacture, and automation of an unmanned ground vehicle for ifm sensors demonstration.
@@ -51,12 +51,16 @@ cv:
         area: Mechanical Engineering (Robotics)
         studyType: Ph.D.
         start_date: 2022
+        highlights:
+          - "Thesis: _Safe Motion Planning for Mobile Robots: Free-Space Representations and Safety Guarantees in Global and Local Planning_"
       - institution: Tecnologico de Monterrey
         location: Monterrey, Mexico
         area: Engineering (Robotics)
         studyType: M.S.
         start_date: 2020
         end_date: 2022
+        highlights:
+          - "Thesis: _Adaptive Sliding Mode Control for an Autonomous Surface Vehicle Subject to Wind, Waves, and Currents_"
       - institution: Tecnologico de Monterrey
         location: Monterrey, Mexico
         area: Mechatronics Engineering
