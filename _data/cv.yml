@@ -26,6 +26,12 @@ cv:
         start_date: 2020-08
         end_date: 2022-06
         summary: Robust control for autonomous systems.
+      - position: Research and Development Intern
+        company: "[ifm](https://www.ifm.com/)"
+        location: San Pedro Garza García, Mexico
+        start_date: 2019-08
+        end_date: 2020-02
+        summary: Design, manufacture, and automation of an unmanned ground vehicle for ifm sensors demonstration.
       - position: Undergraduate Researcher
         company: "[Cyber-Physical Systems group](https://tec.mx/en/research/cyber-physical-systems), Tecnologico de Monterrey"
         location: Monterrey, Mexico
