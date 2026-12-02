@@ -9,7 +9,7 @@ cv:
       - position: Ph.D. Researcher
         company: "[MECO Research Team](https://www.mech.kuleuven.be/en/pma/research/meco), KU Leuven"
         location: Leuven, BE
-        start_date: 2022
+        start_date: 2022-11
         summary: Fast and safe motion planning and control for autonomous systems.
       - position: Robotics Research Contractor
         company: "[Senseable City Lab](https://senseable.mit.edu/), Massachusetts Institute of Technology"
