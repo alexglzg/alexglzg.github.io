@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-06'
 papers:
   j5zC8uMAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -10,7 +10,7 @@ papers:
     title: 'Novel adaptive law for super-twisting controller: USV tracking control under disturbances'
     year: '2023'
   j5zC8uMAAAAJ:3fE2CSJIrl8C:
-    citations: 21
+    citations: 23
     title: Robust model predictive control with control barrier functions for autonomous surface vessels
     year: '2024'
   j5zC8uMAAAAJ:4DMP91E08xMC:
@@ -38,13 +38,17 @@ papers:
     title: Path-following and LiDAR-based obstacle avoidance via NMPC for an autonomous surface vehicle
     year: '2022'
   j5zC8uMAAAAJ:M3ejUd6NZC8C:
-    citations: 3
+    citations: 4
     title: Safe Motion Planning and Control Using Predictive and Adaptive Barrier Methods for Autonomous Surface Vessels
     year: '2025'
   j5zC8uMAAAAJ:MXK_kJrjxJIC:
     citations: 41
     title: Deep Reinforcement Learning Based Tracking Control of an Autonomous Surface Vessel in Natural Waters
     year: '2023'
+  j5zC8uMAAAAJ:R3hNpaxXUhUC:
+    citations: 0
+    title: 'Safe Motion Planning for Mobile Robots: Free-Space Representations and Safety Guarantees in Global and Local Planning'
+    year: '2027'
   j5zC8uMAAAAJ:Se3iqnhoufwC:
     citations: 1
     title: Adaptive Integral Terminal Sliding Mode Guidance and Control for a UUV Under Perturbations
@@ -54,7 +58,7 @@ papers:
     title: Interaction-Aware Sampling-Based Motion Planning for Autonomous Surface Vessels in Urban Waterways
     year: '2026'
   j5zC8uMAAAAJ:Tyk-4Ss8FVUC:
-    citations: 221
+    citations: 222
     title: Guidance and Control Based on Adaptive Sliding Mode Strategy for a USV Subject to Uncertainties
     year: '2021'
   j5zC8uMAAAAJ:UeHWp8X0CEIC:
@@ -62,15 +66,15 @@ papers:
     title: Control of an Unmanned Surface Vehicle Based on Adaptive Dynamic Programming and Deep Reinforcement Learning
     year: '2020'
   j5zC8uMAAAAJ:W7OEmFMy1HYC:
-    citations: 40
+    citations: 41
     title: USV Path-Following Control Based On Deep Reinforcement Learning and Adaptive Control
     year: '2020'
   j5zC8uMAAAAJ:WF5omc3nYNoC:
-    citations: 9
+    citations: 10
     title: A Real-Time NMPC Guidance Law and Robust Control for an Autonomous Surface Vehicle
     year: '2021'
   j5zC8uMAAAAJ:Y0pCki6q_DkC:
-    citations: 69
+    citations: 70
     title: 'Adaptive dynamic programming and deep reinforcement learning for the control of an unmanned surface vehicle: Experimental results'
     year: '2021'
   j5zC8uMAAAAJ:YOwf2qJgpHMC:
@@ -78,7 +82,7 @@ papers:
     title: Adaptive sliding mode control with nonlinear MPC-based obstacle avoidance using LiDAR for an autonomous surface vehicle under disturbances
     year: '2024'
   j5zC8uMAAAAJ:YsMSGLbcyi4C:
-    citations: 21
+    citations: 23
     title: 'Robust visual tracking control based on adaptive sliding mode strategy: Quadrotor UAV-catamaran USV heterogeneous system'
     year: '2021'
   j5zC8uMAAAAJ:ZeXyd9-uunAC:
@@ -86,7 +90,7 @@ papers:
     title: "Constant\u2010Rate Convergence for an Adaptive Sliding Mode Controller Using a Fixed\u2010Time Disturbance Observer"
     year: '2026'
   j5zC8uMAAAAJ:Zph67rFs4hoC:
-    citations: 20
+    citations: 21
     title: Unmanned surface vehicle robust tracking control using an adaptive super-twisting controller
     year: '2024'
   j5zC8uMAAAAJ:_FxGoFyzp5QC:
@@ -110,7 +114,7 @@ papers:
     title: Fast Motion Planning for Non-Holonomic Mobile Robots via a Rectangular Corridor Representation of Structured Environments
     year: '2026'
   j5zC8uMAAAAJ:qUcmZB5y_30C:
-    citations: 4
+    citations: 5
     title: Self-reconfiguring modular robotic boats
     year: '2026'
   j5zC8uMAAAAJ:qjMakFHDy7sC:
@@ -122,7 +126,7 @@ papers:
     title: Adaptive non-singular terminal sliding mode tracking control of an UUV against disturbances
     year: '2022'
   j5zC8uMAAAAJ:u-x6o8ySG0sC:
-    citations: 9
+    citations: 10
     title: 'Control of a Double Thruster Twin-Hull Unmanned Surface Vehicle: Experimental Results'
     year: '2019'
   j5zC8uMAAAAJ:ufrVoPGSRksC:
