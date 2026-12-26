@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-26'
 papers:
   j5zC8uMAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -10,7 +10,7 @@ papers:
     title: 'Novel adaptive law for super-twisting controller: USV tracking control under disturbances'
     year: '2023'
   j5zC8uMAAAAJ:3fE2CSJIrl8C:
-    citations: 23
+    citations: 24
     title: Robust model predictive control with control barrier functions for autonomous surface vessels
     year: '2024'
   j5zC8uMAAAAJ:4DMP91E08xMC:
@@ -34,7 +34,7 @@ papers:
     title: Safe Polytope-in-Polytope Motion Planning and Control with Control Barrier Functions
     year: '2026'
   j5zC8uMAAAAJ:LkGwnXOMwfcC:
-    citations: 73
+    citations: 75
     title: Path-following and LiDAR-based obstacle avoidance via NMPC for an autonomous surface vehicle
     year: '2022'
   j5zC8uMAAAAJ:M3ejUd6NZC8C:
@@ -42,7 +42,7 @@ papers:
     title: Safe Motion Planning and Control Using Predictive and Adaptive Barrier Methods for Autonomous Surface Vessels
     year: '2025'
   j5zC8uMAAAAJ:MXK_kJrjxJIC:
-    citations: 42
+    citations: 43
     title: Deep Reinforcement Learning Based Tracking Control of an Autonomous Surface Vessel in Natural Waters
     year: '2023'
   j5zC8uMAAAAJ:R3hNpaxXUhUC:
@@ -70,7 +70,7 @@ papers:
     title: USV Path-Following Control Based On Deep Reinforcement Learning and Adaptive Control
     year: '2020'
   j5zC8uMAAAAJ:WF5omc3nYNoC:
-    citations: 10
+    citations: 11
     title: A Real-Time NMPC Guidance Law and Robust Control for an Autonomous Surface Vehicle
     year: '2021'
   j5zC8uMAAAAJ:Y0pCki6q_DkC:
@@ -114,11 +114,11 @@ papers:
     title: Adaptive Unmanned Surface Vehicle Control Under Perturbations With a Tunable Settling Time
     year: '2026'
   j5zC8uMAAAAJ:mVmsd5A6BfQC:
-    citations: 2
+    citations: 1
     title: Fast Motion Planning for Non-Holonomic Mobile Robots via a Rectangular Corridor Representation of Structured Environments
     year: '2026'
   j5zC8uMAAAAJ:qUcmZB5y_30C:
-    citations: 4
+    citations: 5
     title: Self-reconfiguring modular robotic boats
     year: '2026'
   j5zC8uMAAAAJ:qjMakFHDy7sC:
